@@ -84,7 +84,7 @@ Uses Express.js to handle incoming requests and provide API responses.
 
 ## 🏗️ System Architecture
 
-text
+```text
       User / Client
             |
             v
@@ -104,11 +104,11 @@ text
             |
             v
      Booking Records
-
+```
 
 ## 📂 Project Structure
 
-text
+```text
 housing-project/
 │
 ├── backend/
@@ -121,7 +121,7 @@ housing-project/
 ├── package.json
 ├── package-lock.json
 └── README.md
-
+```
 
 *Note: The frontend source files were not included in the uploaded project archive.*
 
@@ -129,22 +129,22 @@ housing-project/
 
 ### 1️⃣ Clone the Repository
 
-bash
+```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-
+```
 
 ### 2️⃣ Navigate to the Project
 
-bash
+```bash
 cd housing-project
-
+```
 
 ### 3️⃣ Install Backend Dependencies
 
-bash
+```bash
 cd backend
 npm install
-
+```
 
 ### 4️⃣ Configure MongoDB
 
@@ -152,9 +152,9 @@ Make sure MongoDB is installed and running locally.
 
 The current backend connects to:
 
-text
+```text
 mongodb://127.0.0.1:27017/housingDB
-
+```
 
 The database name is:
 
